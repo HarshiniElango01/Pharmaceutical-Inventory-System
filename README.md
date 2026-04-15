@@ -1,1 +1,2 @@
 # Pharmaceutical-Inventory-System
+MediTrack provides an all-in-one solution for managing medicine inventory with features such as stock tracking, expiry alerts, supplier management, and drug interaction checking. By integrating modern web technologies and a lightweight in-browser database, the system offers a fast, reliable, and easy-to-use platform without requiring server-side infrastructure. Overall, MediTrack improves operational efficiency, enhances decision-making, and supports effective healthcare management.
